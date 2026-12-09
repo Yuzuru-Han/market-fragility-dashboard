@@ -1,16 +1,16 @@
 {
  "v": 1,
  "current": {
-  "when": "2026-12-09T10:54Z",
+  "when": "2026-12-09T17:28Z",
   "level": "elevated",
   "stages": {
    "backdrop": "confirmed",
-   "repo": "confirmed",
+   "repo": "partial",
    "reserves": "confirmed",
    "transmission": "partial",
    "amplification": "partial"
   },
-  "fsi": 66.8,
+  "fsi": 65.7,
   "fsi_state": "watch"
  },
  "events": [
@@ -405,6 +405,14 @@
    "from": "quiet",
    "to": "partial",
    "worse": true
+  },
+  {
+   "when": "2026-12-09T17:28Z",
+   "kind": "stage",
+   "key": "repo",
+   "from": "confirmed",
+   "to": "partial",
+   "worse": false
   }
  ],
  "started": "2026-11-01T12:27Z"
