@@ -1,12 +1,12 @@
 {
  "v": 1,
  "current": {
-  "when": "2026-12-09T17:28Z",
-  "level": "elevated",
+  "when": "2026-12-09T21:26Z",
+  "level": "watch",
   "stages": {
    "backdrop": "confirmed",
    "repo": "partial",
-   "reserves": "confirmed",
+   "reserves": "partial",
    "transmission": "partial",
    "amplification": "partial"
   },
@@ -410,6 +410,22 @@
    "when": "2026-12-09T17:28Z",
    "kind": "stage",
    "key": "repo",
+   "from": "confirmed",
+   "to": "partial",
+   "worse": false
+  },
+  {
+   "when": "2026-12-09T21:26Z",
+   "kind": "level",
+   "key": "level",
+   "from": "elevated",
+   "to": "watch",
+   "worse": false
+  },
+  {
+   "when": "2026-12-09T21:26Z",
+   "kind": "stage",
+   "key": "reserves",
    "from": "confirmed",
    "to": "partial",
    "worse": false
