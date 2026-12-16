@@ -1,11 +1,11 @@
 {
  "v": 1,
  "current": {
-  "when": "2026-12-16T19:15Z",
+  "when": "2026-12-16T21:57Z",
   "level": "elevated",
   "stages": {
    "backdrop": "confirmed",
-   "repo": "partial",
+   "repo": "quiet",
    "reserves": "quiet",
    "transmission": "confirmed",
    "amplification": "partial"
@@ -589,6 +589,14 @@
    "from": "quiet",
    "to": "partial",
    "worse": true
+  },
+  {
+   "when": "2026-12-16T21:57Z",
+   "kind": "stage",
+   "key": "repo",
+   "from": "partial",
+   "to": "quiet",
+   "worse": false
   }
  ],
  "started": "2026-11-01T12:27Z"
